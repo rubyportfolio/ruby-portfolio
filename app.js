@@ -325,7 +325,9 @@ const serviceItems=[
   {label:'Web design',src:image(18)},
   {label:'Social media',src:image(78)},
   {label:'Retail design',src:image(0)},
-  {label:'AI content',src:'./reel-1.jpg'}
+  {label:'AI content',src:'./reel-1.jpg'},
+  {label:'Meta Ads',icon:'AD',iconClass:'meta'},
+  {label:'Email marketing',icon:'✉',iconClass:'email'}
 ];
 const servicesSection=document.querySelector('#services');
 const serviceScene=document.querySelector('#service-scene');
@@ -333,19 +335,30 @@ const serviceDrum=document.querySelector('#service-drum');
 const serviceToggle=document.querySelector('#services-toggle');
 const serviceToggleLabel=document.querySelector('#services-toggle-label');
 const serviceFaces=[...serviceItems,...serviceItems];
+// Match the cylinder radius to the number of faces so their edges do not overlap.
+serviceScene.style.setProperty('--service-radius',`calc(var(--service-row)*${(1/(2*Math.tan(Math.PI/serviceFaces.length))).toFixed(3)})`);
 serviceFaces.forEach((item,i)=>{
   const row=document.createElement('div');
   row.className='service-face'+(i%2?' service-face-accent':'');
   row.style.setProperty('--face-angle',i*360/serviceFaces.length+'deg');
-  const img=document.createElement('img');
-  img.className='service-art'+(item.contain?' service-art-contain':'');
-  img.src=item.src;
-  img.alt='';
-  img.decoding='async';
+  const art=document.createElement(item.icon?'span':'img');
+  art.className='service-art'+(item.contain?' service-art-contain':'');
+  if(item.icon){
+    art.classList.add('service-art-marketing','service-art-'+item.iconClass);
+    const mark=document.createElement('span');
+    mark.className='service-art-mark';
+    mark.textContent=item.icon;
+    art.append(mark);
+    art.setAttribute('aria-hidden','true');
+  }else{
+    art.src=item.src;
+    art.alt='';
+    art.decoding='async';
+  }
   const title=document.createElement('span');
   title.className='service-face-title';
   title.textContent=item.label;
-  row.append(img,title);serviceDrum.append(row);
+  row.append(art,title);serviceDrum.append(row);
 });
 let servicePaused=false, serviceInView=false;
 function syncServiceMotion(){
