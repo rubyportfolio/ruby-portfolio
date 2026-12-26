@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ruby's Dubai-based graphic and digital design portfolio. Explore branding, packaging, print, campaigns and digital design.">
+<title>Ruby — Graphic Design Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600&amp;display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header shell">
+  <a href="#home" class="brand" aria-label="Ruby home"><span class="mark">r<span>.</span></span><span>RUBY</span></a>
+  <nav id="nav" aria-label="Main navigation"><a href="#home" class="nav-link active">Home</a><a href="#work" class="nav-link">Packaging</a><a href="#websites" class="nav-link">Websites</a><a href="#branding" class="nav-link">Branding</a><a href="#showreel" class="nav-link">Reels</a><a href="#logos" class="nav-link">Logos</a><a href="#about" class="nav-link">About</a><a href="#feedback" class="nav-link">Feedback</a><a href="#contact" class="nav-link">Contact</a></nav>
+  <a class="header-cta" href="mailto:rubyzs0786@gmail.com">Let's talk <span class="tiny-dot"></span></a>
+  <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+</header>
+
+<main id="home">
+  <section class="ruby-hero" id="ruby-hero" aria-labelledby="ruby-hero-title">
+    <div class="ruby-hero-topline shell"><span class="ruby-hero-eyebrow">CREATIVE PORTFOLIO</span><span>BASED IN DUBAI, UAE</span></div>
+    <div class="ruby-hero-stage">
+      <div class="ruby-hero-marquee" aria-hidden="true">
+        <div class="ruby-hero-marquee-track">
+          <span>RUBY <i>✳</i> DESIGN IN MOTION <i>✳</i></span>
+          <span>RUBY <i>✳</i> DESIGN IN MOTION <i>✳</i></span>
+        </div>
+      </div>
+      <div class="ruby-hero-shapes" aria-hidden="true">
+        <div class="ruby-float ruby-float-ribbon"><div class="ruby-float-image"></div></div>
+        <div class="ruby-float ruby-float-flower"><div class="ruby-float-image"></div></div>
+        <div class="ruby-float ruby-float-loop"><div class="ruby-float-image"></div></div>
+        <div class="ruby-float ruby-float-capsule"><div class="ruby-float-image"></div></div>
+      </div>
+      <div class="ruby-hero-person">
+        <div class="ruby-hero-intro">
+          <h1 id="ruby-hero-title">Hi, I'm <em>Ruby.</em></h1>
+          <p>Graphic &amp; Digital Designer</p>
+        </div>
+        <div class="ruby-hero-portrait">
+          <div class="ruby-portrait-frame">
+            <img src="assets/ruby-portrait.png" alt="Ruby, graphic and digital designer" width="1254" height="1254" fetchpriority="high">
+          </div>
+          <span class="ruby-portrait-corner" aria-hidden="true">✳</span>
+        </div>
+        <p class="ruby-hero-disciplines">Branding <span>·</span> Packaging <span>·</span> Digital</p>
+        <div class="ruby-hero-actions">
+          <a class="ruby-hero-cta" href="#contact">Let's work together</a>
+          <a class="ruby-hero-work" href="#work">Explore my work</a>
+        </div>
+      </div>
+    </div>
+    <div class="ruby-hero-footer shell">
+      <button class="ruby-motion-button" id="ruby-hero-motion" aria-label="Pause hero animation" aria-pressed="false"><span class="pause-symbol" aria-hidden="true"><i></i><i></i></span><span id="ruby-hero-motion-label">Pause motion</span></button>
+      <a class="scroll-link" href="#work">Scroll to selected work <span class="scroll-notch" aria-hidden="true"></span></a>
+      <a class="ruby-hero-more" href="#about">About me</a>
+    </div>
+  </section>
+  <div class="ribbon" aria-label="Creative disciplines"><div><span>BRAND IDENTITY</span><i>✳</i><span>PACKAGING DESIGN</span><i>✳</i><span>VISUAL COMMUNICATION</span><i>✳</i><span>WEB DESIGN</span><i>✳</i><span>BRAND IDENTITY</span><i>✳</i><span>PACKAGING DESIGN</span><i>✳</i><span>VISUAL COMMUNICATION</span><i>✳</i><span>WEB DESIGN</span><i>✳</i></div></div>
+  <section id="work" class="work shell" aria-labelledby="work-title">
+    <div class="featured-heading"><h2 id="work-title">Packaging Design</h2><div class="packaging-controls"><button type="button" class="button featured-view-all packaging-motion-control" id="packaging-motion" aria-pressed="false" aria-label="Pause packaging gallery motion"><span class="services-control-icon" aria-hidden="true"></span><span id="packaging-motion-label">Pause motion</span></button><button class="button featured-view-all" id="toggle-work" aria-controls="project-grid" aria-expanded="false">View all packaging</button></div></div>
+    <div id="project-grid" class="project-grid" aria-label="Packaging design gallery"></div>
+    <div class="work-bottom" id="work-summary"><p id="project-count"></p></div>
+  </section>
+  <section id="creative-work" class="portfolio-section shell" aria-labelledby="creative-title">
+    <div class="featured-heading"><h2 id="creative-title">Print & Creative Work</h2></div>
+    <div id="creative-grid" class="project-grid"></div>
+  </section>
+  <section id="websites" class="portfolio-section shell" aria-labelledby="websites-title">
+    <div class="featured-heading"><h2 id="websites-title">Website Design</h2><span class="portfolio-section-info">3 LIVE WEBSITES</span></div>
+    <div class="website-grid" id="website-grid"></div>
+  </section>
+  <section id="branding" class="portfolio-section branding-section shell" aria-labelledby="branding-title">
+    <div class="featured-heading"><h2 id="branding-title">Branding Work</h2><a class="button featured-view-all" href="#logos">View logos</a></div>
+    <div class="branding-grid" id="branding-grid"></div>
+  </section>
+  <section id="showreel" class="showreel shell" aria-labelledby="showreel-title">
+    <div class="showreel-frame">
+      <div class="showreel-art" aria-label="Preview of Ruby's two AI reels">
+        <button type="button" class="reel-preview reel-preview-first" data-reel="0" aria-label="Play snowy bird AI reel">
+          <video src="assets/reel-1.mp4" poster="assets/reel-1.jpg" preload="metadata" muted playsinline loop aria-hidden="true"></video>
+          <span class="reel-preview-label">Winter Bird <span class="reel-preview-icon" aria-hidden="true"></span></span>
+        </button>
+        <button type="button" class="reel-preview reel-preview-second" data-reel="1" aria-label="Play rainy-window kitten AI reel">
+          <video src="assets/reel-2.mp4" poster="assets/reel-2.jpg" preload="metadata" muted playsinline loop aria-hidden="true"></video>
+          <span class="reel-preview-label">Rainy Day <span class="reel-preview-icon" aria-hidden="true"></span></span>
+        </button>
+      </div>
+      <div class="showreel-copy">
+        <div class="showreel-title-block">
+          <p class="showreel-kicker">AI REELS</p>
+          <h2 id="showreel-title">SHOWREEL<span>2026</span></h2>
+          <p class="showreel-length">2 short films · 43 sec</p>
+          <button type="button" class="showreel-play" id="showreel-play"><span class="showreel-play-triangle" aria-hidden="true"></span> Play showreel</button>
+          <div class="showreel-views">
+            <strong>125.9K</strong>
+            <span>Approx. combined views across 6 popular AI Antics Shorts</span>
+            <a href="#shorts-performance">See view breakdown</a>
+          </div>
+        </div>
+        <button type="button" class="showreel-motion-toggle" id="showreel-motion-toggle" aria-pressed="false" hidden><span class="services-control-icon" aria-hidden="true"></span><span id="showreel-motion-label">Pause previews</span></button>
+      </div>
+    </div>
+    <div id="shorts-performance" class="shorts-performance" aria-labelledby="shorts-performance-title">
+      <div class="shorts-heading">
+        <div><h3 id="shorts-performance-title">AI Antics · Popular Shorts</h3><p>View counts from the supplied YouTube screenshot; not live statistics.</p></div>
+        <a class="button featured-view-all" href="https://www.youtube.com/@AIAntics786/shorts" target="_blank" rel="noopener noreferrer">View channel</a>
+      </div>
+      <div class="shorts-grid">
+          <article class="short-card"><div class="short-visual" style="--short-x:4.3478%" aria-hidden="true"></div><div class="short-details"><strong>36K<span> views</span></strong><h4>Fridge Got Even Angrier</h4></div></article>
+          <article class="short-card"><div class="short-visual" style="--short-x:22.4953%" aria-hidden="true"></div><div class="short-details"><strong>34K<span> views</span></strong><h4>Cuteness Overload!</h4></div></article>
+          <article class="short-card"><div class="short-visual" style="--short-x:40.5482%" aria-hidden="true"></div><div class="short-details"><strong>28K<span> views</span></strong><h4>Fridge Be Like</h4></div></article>
+          <article class="short-card"><div class="short-visual" style="--short-x:58.6957%" aria-hidden="true"></div><div class="short-details"><strong>10K<span> views</span></strong><h4>The Monkey Was a Bully</h4></div></article>
+          <article class="short-card"><div class="short-visual" style="--short-x:76.7486%" aria-hidden="true"></div><div class="short-details"><strong>9.1K<span> views</span></strong><h4>Meow Meow Meowww</h4></div></article>
+          <article class="short-card"><div class="short-visual" style="--short-x:94.8015%" aria-hidden="true"></div><div class="short-details"><strong>8.8K<span> views</span></strong><h4>Fridge Mood Swings</h4></div></article>
+      </div>
+    </div>
+  </section>
+  <section id="logos" class="logos-section shell">
+    <div class="section-kicker"><span>VISUAL IDENTITY</span><span>LOGO DESIGN</span></div>
+    <div class="section-intro"><h2>Distinctive<br><em>identities.</em></h2><p>Explore my logo collection, from bold marks to timeless typographic designs.</p></div>
+    <div class="logo-studio" id="logo-studio">
+      <div class="logo-spotlight" id="logo-spotlight">
+        <div class="logo-spotlight-top">
+          <span class="logo-spotlight-status"><span class="logo-signal" aria-hidden="true"></span>Logo spotlight</span>
+          <button type="button" class="logo-motion-button" id="logo-motion" aria-pressed="false" aria-label="Pause logo spotlight animation"><span class="logo-motion-symbol" aria-hidden="true">Ⅱ</span><span id="logo-motion-label">Pause motion</span></button>
+        </div>
+        <button type="button" class="logo-feature-button" id="logo-feature-button" aria-label="View BID Trading logo">
+          <span class="logo-feature-stage">
+            <span class="logo-feature-backplate" aria-hidden="true"></span>
+            <span class="logo-feature-card"><img id="logo-feature-image" src="assets/work-16.webp" alt="BID Trading logo"><span class="logo-feature-scan" aria-hidden="true"></span></span>
+          </span>
+          <span class="logo-feature-caption"><strong id="logo-feature-name">BID Trading</strong><span class="logo-feature-open">View design <span aria-hidden="true">+</span></span></span>
+        </button>
+        <div class="logo-spotlight-progress" aria-hidden="true"><i id="logo-progress"></i></div>
+      </div>
+      <div class="logo-grid" id="logo-grid" aria-label="Logo design collection"></div>
+    </div>
+  </section>
+  <section id="about" class="about" aria-labelledby="about-title">
+    <div class="shell about-inner">
+      <div class="about-collage">
+        <div class="section-kicker"><span>THE DESIGNER</span><span>BASED IN DUBAI, UAE</span></div>
+        <div class="about-grid">
+          <div class="about-copy">
+            <h2 id="about-title">Graphic<br><span class="about-title-accent">designer<span class="about-period">.</span></span></h2>
+            <span class="about-name-label">Hi, I'm Ruby.</span>
+            <p class="about-lead">Design is how I turn ideas into something people can see, feel and remember.</p>
+            <p>I'm a graphic designer with a modern design sensibility, focused on minimalism, typography and impactful imagery. My work spans print, branding, packaging, retail campaigns and websites — with a commitment to clear, effective visual communication.</p>
+            <div class="about-cv-actions"><a class="button dark-button about-cv" href="./assets/ruby-khan-cv.pdf" target="_blank" rel="noopener noreferrer" title="Open the PDF in a new tab to view or download"><span>Download my CV</span><span class="cv-download-icon" aria-hidden="true"></span></a><a class="about-cv-save" href="./assets/ruby-khan-cv.pdf" download="Ruby Khan CV.pdf">Save PDF directly</a></div>
+          </div>
+          <div class="about-portrait-shell">
+            <span class="about-doodle about-doodle-star" aria-hidden="true">✳</span>
+            <span class="about-doodle about-doodle-spark" aria-hidden="true">✦</span>
+            <div class="portrait-wrap" id="about-portrait">
+              <div class="portrait-visual"><img src="assets/ruby-portrait.png" alt="Portrait of Ruby"><div class="portrait-sheen" aria-hidden="true"></div></div>
+              <div class="portrait-name"><strong>Ruby</strong><span class="portrait-mark" aria-hidden="true">r<span>.</span></span></div>
+            </div>
+            <span class="about-tape" aria-hidden="true"></span>
+            <a class="about-skill-tag" href="#services">Branding · Packaging · Digital <span aria-hidden="true">✳</span></a>
+          </div>
+          <aside class="about-extras" aria-label="Creative tools and work">
+            <div class="about-notepad">
+              <span class="about-note-tape" aria-hidden="true"></span>
+              <h3>My creative<br><em>tools.</em></h3>
+              <ul class="about-tools-list">
+                <li><span class="about-tool-mark about-tool-ps">Ps</span>Photoshop</li>
+                <li><span class="about-tool-mark about-tool-ai">Ai</span>Illustrator</li>
+                <li><span class="about-tool-mark about-tool-pr">Pr</span>Premiere Pro</li>
+                <li><span class="about-tool-mark about-tool-ca">Ca</span>Canva</li>
+                <li><span class="about-tool-mark about-tool-wp">W</span>WordPress</li>
+              </ul>
+              <p class="about-extra-tools">Also: Firefly, Elementor, CapCut &amp; Runway</p>
+            </div>
+            <a class="about-work-scrap" href="#branding">
+              <img src="assets/indian-agro-branding-tea.webp" alt="Ruby’s Indian Agro Products tea gift catalogue design" loading="lazy">
+              <span>Explore my branding work <i aria-hidden="true">+</i></span>
+            </a>
+          </aside>
+        </div>
+      </div>
+      <div class="experience-grid">
+        <div><h3>Experience</h3><article class="timeline"><span>2022</span><div><strong>DAYTODAY UAE</strong><p>Graphic Designer · Retail marketing materials, brochures, banners, posters and advertisements.</p></div></article><article class="timeline"><span>2015</span><div><strong>Indian Agro Products, India</strong><p>Graphic Designer · Catalogs, business cards, banners, photo editing and basic website editing.</p></div></article></div>
+        <div><h3>Education</h3><article class="timeline"><span>2017</span><div><strong>IGNOU University, Delhi</strong><p>Master of Social Work (MSW)</p></div></article><article class="timeline"><span>2013</span><div><strong>Khazani / F-Tec, Delhi</strong><p>Computer Application & Multimedia</p></div></article></div>
+      </div>
+    </div>
+  </section>
+  <section id="services" class="services shell">
+    <div class="featured-heading services-heading">
+      <h2>My Services</h2>
+      <button type="button" class="button featured-view-all services-toggle" id="services-toggle" aria-pressed="false" hidden><span class="services-control-icon" aria-hidden="true"></span><span id="services-toggle-label">Pause motion</span></button>
+    </div>
+    <div class="service-scene" id="service-scene" aria-hidden="true" hidden>
+      <div class="service-camera"><div class="service-drum" id="service-drum"></div></div>
+    </div>
+    <div class="service-list" aria-label="Design services">
+      <div><span class="service-name">Brand identity & logo design</span><span>Logos, stationery, visual guidelines</span></div>
+      <div><span class="service-name">Packaging & product graphics</span><span>Labels, cartons, retail-ready artwork</span></div>
+      <div><span class="service-name">Print & retail advertising</span><span>Flyers, catalogs, posters, banners</span></div>
+      <div><span class="service-name">Web & digital design</span><span>WordPress and digital experiences</span></div>
+      <div><span class="service-name">Social media & AI content</span><span>Creative posts and short-form visuals</span></div>
+    </div>
+  </section>
+  <section id="feedback" class="feedback-section shell" aria-labelledby="feedback-title">
+    <div class="featured-heading feedback-heading">
+      <h2 id="feedback-title">Client Feedback</h2>
+    </div>
+    <div class="feedback-scene" id="feedback-scene">
+      <div class="feedback-grid" id="feedback-ring">
+      <figure class="feedback-card feedback-card-warm">
+        <span class="feedback-stars" aria-hidden="true">★★★★★</span>
+        <blockquote>
+          <p>Excellent experience! Great support with website development, SEO, and digital marketing. Very professional, helpful, and responsive throughout. Highly recommended!</p>
+        </blockquote>
+        <figcaption><span class="feedback-accent" aria-hidden="true"></span><span class="feedback-person"><strong>Rekha Mukhija</strong><span class="feedback-role">Sourcing Manager</span></span></figcaption>
+      </figure>
+      <figure class="feedback-card feedback-card-cream">
+        <span class="feedback-stars" aria-hidden="true">★★★★★</span>
+        <blockquote>
+          <p>Your services are excellent and you have the deep knowledge of web related services.<br>Wishing you a very bright future!<br>I will assign some more work to you.</p>
+        </blockquote>
+        <figcaption><span class="feedback-accent" aria-hidden="true"></span><span class="feedback-person"><strong>Narender Chawla</strong><span class="feedback-role">Director — Strategic Sourcing</span></span></figcaption>
+      </figure>
+      </div>
+    </div>
+    <div class="feedback-controls" id="feedback-controls" aria-label="Testimonial carousel controls" hidden>
+      <button type="button" id="feedback-prev" class="button featured-view-all" aria-label="Previous testimonial">Previous</button>
+      <button type="button" id="feedback-toggle" class="button featured-view-all" aria-pressed="false"><span class="services-control-icon" aria-hidden="true"></span><span id="feedback-toggle-label">Pause motion</span></button>
+      <button type="button" id="feedback-next" class="button featured-view-all" aria-label="Next testimonial">Next</button>
+    </div>
+  </section>
+
+  <section id="contact" class="contact contact-motion" aria-labelledby="contact-title">
+    <canvas class="contact-pattern" id="contact-pattern" aria-hidden="true"></canvas>
+    <div class="shell contact-inner">
+      <div class="contact-top">
+        <span class="contact-location">DUBAI · UAE</span>
+        <button type="button" class="button featured-view-all contact-motion-toggle" id="contact-motion-toggle" aria-pressed="false" hidden><span class="services-control-icon" aria-hidden="true"></span><span id="contact-motion-label">Pause motion</span></button>
+      </div>
+      <div class="contact-center">
+        <h2 id="contact-title"><span>LET'S CONNECT</span><span class="contact-title-dot">.</span></h2>
+        <a class="contact-portrait-card" href="mailto:rubyzs0786@gmail.com" aria-label="Email Ruby about your project">
+          <img src="assets/ruby-portrait.png" alt="Portrait of Ruby">
+          <span class="contact-card-text"><small>Hi, I'm Ruby.</small><strong>Let's talk about your project.</strong><span class="contact-card-action">Get in touch</span></span>
+        </a>
+      </div>
+      <div class="contact-links"><a href="mailto:rubyzs0786@gmail.com">rubyzs0786@gmail.com</a><a href="tel:+971561095021">+971 56 109 5021</a><a href="https://www.digiexperthub.com/" target="_blank" rel="noopener noreferrer">digiexperthub.com</a></div>
+    </div>
+  </section>
+</main>
+<footer id="footer" class="shell footer animated-footer">
+  <div class="footer-panel">
+    <div class="footer-top">
+      <a class="footer-return" href="#home">Back to top</a>
+      <button type="button" class="button featured-view-all footer-motion" id="footer-motion" aria-pressed="false" hidden><span class="services-control-icon" aria-hidden="true"></span><span id="footer-motion-label">Pause motion</span></button>
+    </div>
+    <h2 class="footer-wordmark" aria-label="Ruby">
+      <span class="footer-word-fallback" aria-hidden="true">RUBY</span>
+      <canvas id="footer-wordmark" aria-hidden="true"></canvas>
+    </h2>
+    <p class="footer-role">Graphic &amp; Digital Designer</p>
+    <div class="footer-nav" role="navigation" aria-label="Footer navigation">
+      <a href="#home">Home</a><a href="#work">Packaging</a><a href="#websites">Websites</a><a href="#branding">Branding</a><a href="#showreel">Reels</a><a href="#logos">Logos</a><a href="#about">About</a><a href="#services">Services</a><a href="#feedback">Feedback</a><a href="#contact">Contact</a>
+    </div>
+    <p class="footer-copyright">© 2026 Ruby. All rights reserved.</p>
+  </div>
+</footer>
+<dialog id="project-dialog" aria-labelledby="dialog-title">
+ <div class="dialog-top"><div><span id="dialog-category"></span><h2 id="dialog-title"></h2></div><button class="close" aria-label="Close project">×</button></div>
+ <p id="dialog-description"></p>
+ <div id="social-view-controls" class="social-view-controls" role="group" aria-label="Artwork display" hidden><button type="button" id="social-view-mockup" aria-pressed="true">Mockup</button><button type="button" id="social-view-original" aria-pressed="false">Original artwork</button></div>
+ <div class="gallery"><button class="gallery-arrow prev" aria-label="Previous image">‹</button><div id="gallery-media"></div><button class="gallery-arrow next" aria-label="Next image">›</button></div>
+ <div class="gallery-bottom"><span id="gallery-count"></span><span id="gallery-view-label" hidden></span><a id="gallery-page-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Visit page ↗</a><div id="gallery-thumbs"></div></div>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>
