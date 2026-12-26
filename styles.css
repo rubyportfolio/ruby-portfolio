@@ -543,7 +543,7 @@ dialog{background:#1b201d;color:var(--ink);border:1px solid #50584e;border-radiu
 .shorts-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
 .short-card{min-width:0;background:#1b201d;overflow:hidden;border:1px solid #3e463d;border-radius:12px}
 .short-visual{
- width:100%;aspect-ratio:184/278;background-image:url("assets/ai-antics-popular.webp");
+ width:100%;aspect-ratio:184/278;background-image:url("./ai-antics-popular.webp");
  background-position:var(--short-x) 81.25%;background-size:675% 232.3741%;background-repeat:no-repeat;
  background-color:#232822;
 }
@@ -916,8 +916,8 @@ dialog{background:#1b201d;color:var(--ink);border:1px solid #50584e;border-radiu
 }
 
 /* Preserve the supplied catalogue mockup in its entirety. */
-.branding-artwork img[src="assets/indian-agro-branding-tea.webp"],.project-image img[src="assets/indian-agro-branding-tea.webp"]{object-fit:contain;background:#c6b9aa}
-.branding-card:hover img[src="assets/indian-agro-branding-tea.webp"]{transform:none}
+.branding-artwork img[src="./indian-agro-branding-tea.webp"],.project-image img[src="./indian-agro-branding-tea.webp"]{object-fit:contain;background:#c6b9aa}
+.branding-card:hover img[src="./indian-agro-branding-tea.webp"]{transform:none}
 
 /* About collage — a charcoal design-desk composition with the actual portrait,
    original client artwork and the site's warm white / coral palette. */
@@ -1145,7 +1145,7 @@ dialog{background:#1b201d;color:var(--ink);border:1px solid #50584e;border-radiu
 .ruby-hero-work:hover{color:var(--accent);text-decoration-color:var(--accent)}
 .ruby-hero-shapes{position:absolute;z-index:2;max-width:1160px;width:95%;height:100%;left:50%;top:0;transform:translateX(-50%);pointer-events:none}
 .ruby-float{position:absolute;width:clamp(185px,18vw,280px);aspect-ratio:1;transform:translate(calc(var(--hero-x)*var(--parallax,1)),calc(var(--hero-y)*var(--parallax,1)));transition:transform .45s cubic-bezier(.2,.7,.2,1);pointer-events:auto}
-.ruby-float-image{width:100%;height:100%;background-image:url("assets/ruby-hero-shapes.png");background-size:200% 200%;background-repeat:no-repeat;filter:drop-shadow(0 12px 13px #0005);animation:ruby-hero-float var(--duration,7s) ease-in-out var(--delay,0s) infinite;will-change:transform}
+.ruby-float-image{width:100%;height:100%;background-image:url("./ruby-hero-shapes.png");background-size:200% 200%;background-repeat:no-repeat;filter:drop-shadow(0 12px 13px #0005);animation:ruby-hero-float var(--duration,7s) ease-in-out var(--delay,0s) infinite;will-change:transform}
 .ruby-float-ribbon{left:10%;top:1%;--parallax:1.2;--duration:8s;--delay:-2s;--rotation:-15deg}
 .ruby-float-ribbon .ruby-float-image{background-position:100% 0}
 .ruby-float-flower{right:9%;top:0;--parallax:-.9;--duration:7s;--delay:-3.5s;--rotation:13deg}

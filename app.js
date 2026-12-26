@@ -1,22 +1,22 @@
-const image = n => 'assets/work-'+n+'.webp';
+const image = n => './work-'+n+'.webp';
 const project = (name,category,sub,cover,items,description)=>({name,category,sub,cover:typeof cover==='number'?image(cover):cover,items:items.map(n=>typeof n==='number'?{src:image(n),type:'image'}:n),description});
 const pageCapture=(src,viewLabel,shortLabel,url,position='center top')=>({src,type:'image',viewLabel,shortLabel,url,position});
 const websiteProject=(name,sub,theme,items,description,url)=>({name,category:'Website',sub,theme,cover:items[0].src,items,description,url});
 const websiteProjects=[
  websiteProject('Indian Agro Products Website','Agricultural sourcing & trade','agro',[
-  pageCapture('assets/website-indian-agro.jpg','Home page','Home','https://indianagroproducts.in/'),
+  pageCapture('./website-indian-agro.jpg','Home page','Home','https://indianagroproducts.in/'),
   pageCapture(image(10),'Product range — homepage section','Product range','https://indianagroproducts.in/','center 14.5%'),
   pageCapture(image(10),'Product categories — homepage section','Products','https://indianagroproducts.in/','center 36%')
  ],'Website design for Indian Agro Products, presenting agricultural sourcing solutions, products and global trade enquiries. Explore the homepage and its product sections.','https://indianagroproducts.in/'),
  websiteProject('BID Trading Website','Mining & mineral trading','bid',[
-  pageCapture('assets/ruby-bid-home.jpg','Home page','Home','https://bid-trading.com/'),
-  pageCapture('assets/ruby-bid-about.jpg','About page','About','https://bid-trading.com/about/'),
-  pageCapture('assets/ruby-bid-products.jpg','Products page','Products','https://bid-trading.com/projects/')
+  pageCapture('./ruby-bid-home.jpg','Home page','Home','https://bid-trading.com/'),
+  pageCapture('./ruby-bid-about.jpg','About page','About','https://bid-trading.com/about/'),
+  pageCapture('./ruby-bid-products.jpg','Products page','Products','https://bid-trading.com/projects/')
  ],'Website design for a mineral trading business, showcasing the homepage, company information and product layouts with navy and orange branding.','https://bid-trading.com/'),
  websiteProject('Shubhya International Website','Industrial & consumer product sourcing','shubhya',[
-  pageCapture('assets/ruby-shubh-home.jpg','Home page','Home','https://shubhyasourcing.com/'),
-  pageCapture('assets/ruby-shubh-about.jpg','About page','About','https://shubhyasourcing.com/about/'),
-  pageCapture('assets/ruby-shubh-products.jpg','Engineering products page','Products','https://shubhyasourcing.com/engineering-parts-components-sub-assemblies/')
+  pageCapture('./ruby-shubh-home.jpg','Home page','Home','https://shubhyasourcing.com/'),
+  pageCapture('./ruby-shubh-about.jpg','About page','About','https://shubhyasourcing.com/about/'),
+  pageCapture('./ruby-shubh-products.jpg','Engineering products page','Products','https://shubhyasourcing.com/engineering-parts-components-sub-assemblies/')
  ],'Corporate website design for Shubhya International, showcasing engineering components, finished products and sourcing services.','https://shubhyasourcing.com/')
 ];
 const projects=[
@@ -27,18 +27,18 @@ project('Tea Gift Collection','Print','Catalog design',20,[20,22,23,24,25,26,27,
 project('Day To Day Retail Campaigns','Print','Banners · Retail promotions',0,[0,1,2,3],'High-impact retail campaign banners designed around promotional themes including summer deals, cool deals and back-to-school.'),
 ...websiteProjects,
 project('Food & Beverage Packaging','Packaging','Product labels · Mockups',55,[55,53,46,60,74,44,66,67],'Packaging artwork for food and beverage products, including dried fruits, sauces, seasoning and bottled water.'),
-project('Indian Agro Products','Branding','Logo · Brochure design','assets/indian-agro-branding-tea.webp',[{src:'assets/indian-agro-branding-tea.webp',type:'image'},21,11,4,5,6,7,8,9],'Visual identity and print communication for Indian Agro Products, including its logo and brochure designs.'),
+project('Indian Agro Products','Branding','Logo · Brochure design','./indian-agro-branding-tea.webp',[{src:'./indian-agro-branding-tea.webp',type:'image'},21,11,4,5,6,7,8,9],'Visual identity and print communication for Indian Agro Products, including its logo and brochure designs.'),
 project('Retail Flyers','Print','Promotional flyers',33,[33,32],'Multi-product retail print promotions with a clear product grid, pricing hierarchy and promotional design.'),
 project('ODO Paper Cups & Kitchen Goods','Packaging','Paper cups · Kitchen goods',61,[61,41,42,43,45,57],'Pack designs and mockups for ODO paper cups and other kitchen goods.'),
-project('ODO Cutlery Packaging','Packaging','Front & back pouch mockups · Flat artwork','assets/odo-cutlery-04.webp',[{src:'assets/odo-cutlery-04.webp',type:'image'},{src:'assets/odo-cutlery-03.webp',type:'image'},{src:'assets/odo-cutlery-10.webp',type:'image'},{src:'assets/odo-cutlery-09.webp',type:'image'}],'Two ODO cutlery packaging concepts in red, blue and white. Each concept includes its original front-and-back pouch mockup and the corresponding flat print artwork.'),
+project('ODO Cutlery Packaging','Packaging','Front & back pouch mockups · Flat artwork','./odo-cutlery-04.webp',[{src:'./odo-cutlery-04.webp',type:'image'},{src:'./odo-cutlery-03.webp',type:'image'},{src:'./odo-cutlery-10.webp',type:'image'},{src:'./odo-cutlery-09.webp',type:'image'}],'Two ODO cutlery packaging concepts in red, blue and white. Each concept includes its original front-and-back pouch mockup and the corresponding flat print artwork.'),
 
-project('Cloris Detergent Powder','Packaging','Carton design · Dielines · 2 variants','assets/cloris-detergent-deep-clean.webp',[{src:'assets/cloris-detergent-deep-clean.webp',type:'image'},{src:'assets/cloris-detergent-power-wash.webp',type:'image'}],'Two 1 kg Cloris detergent powder carton design concepts: a navy and red Deep Clean variant and a blue and white Power Wash variant. Both original artworks include the carton dieline and an assembled box visualization.'),
+project('Cloris Detergent Powder','Packaging','Carton design · Dielines · 2 variants','./cloris-detergent-deep-clean.webp',[{src:'./cloris-detergent-deep-clean.webp',type:'image'},{src:'./cloris-detergent-power-wash.webp',type:'image'}],'Two 1 kg Cloris detergent powder carton design concepts: a navy and red Deep Clean variant and a blue and white Power Wash variant. Both original artworks include the carton dieline and an assembled box visualization.'),
 project('Home Care Packaging','Packaging','Detergent · Fabric softener',54,[54,56,68,69,63,64,65],'Packaging work for everyday home care products including detergent, fabric softener, tissues and waste bags.'),
 project('Social Media & Posters','Social','Campaign visuals',78,[78,75,76,77,79,80,81],'Social content and poster designs across seasonal events, retail announcements and beauty services.'),
-project('Product Labels & Wraps','Packaging','Lunch box labels · Product cards · Sufra wrap',58,[58,59,62,{src:'assets/sufra.jpg',type:'image'}],'Original product labels and packaging artwork for lunch boxes, retail product cards and Sufra rolls.'),
+project('Product Labels & Wraps','Packaging','Lunch box labels · Product cards · Sufra wrap',58,[58,59,62,{src:'./sufra.jpg',type:'image'}],'Original product labels and packaging artwork for lunch boxes, retail product cards and Sufra rolls.'),
 project('Apparel & Footwear Graphics','Product','T-shirts · Slippers',84,[84,85,86,87,82,83],'Product graphics and design explorations across apparel and footwear.'),
-project('Seasonal Store Graphics','Print','Supermarket entrance · Halloween','assets/halloween-supermarket-entrance.webp',[{src:'assets/halloween-supermarket-entrance.webp',type:'image',viewLabel:'Entrance mockup'},{src:image(31),type:'image',viewLabel:'Original artwork'}],'Halloween supermarket entrance branding, presented as an illustrative AI-assisted installation mockup alongside the original door-surround artwork.'),
-{name:'AI Creative Reels',category:'Social',sub:'Short-form video · AI content',cover:'assets/reel-1.jpg',items:[{src:'assets/reel-1.mp4',type:'video',poster:'assets/reel-1.jpg'},{src:'assets/reel-2.mp4',type:'video',poster:'assets/reel-2.jpg'}],description:'Two selected short-form creative videos from the supplied AI reel collection.'}
+project('Seasonal Store Graphics','Print','Supermarket entrance · Halloween','./halloween-supermarket-entrance.webp',[{src:'./halloween-supermarket-entrance.webp',type:'image',viewLabel:'Entrance mockup'},{src:image(31),type:'image',viewLabel:'Original artwork'}],'Halloween supermarket entrance branding, presented as an illustrative AI-assisted installation mockup alongside the original door-surround artwork.'),
+{name:'AI Creative Reels',category:'Social',sub:'Short-form video · AI content',cover:'./reel-1.jpg',items:[{src:'./reel-1.mp4',type:'video',poster:'./reel-1.jpg'},{src:'./reel-2.mp4',type:'video',poster:'./reel-2.jpg'}],description:'Two selected short-form creative videos from the supplied AI reel collection.'}
 ];
 const grid=document.querySelector('#project-grid'),toggle=document.querySelector('#toggle-work'),count=document.querySelector('#project-count');
 const packagingProjects=projects.filter(p=>p.category==='Packaging');
@@ -58,7 +58,7 @@ function projectCard(p,container){
  b.innerHTML='<div class="project-image"><img loading="lazy" src="'+p.cover+'" alt="'+p.name+' artwork"><span class="card-action" aria-hidden="true">+</span></div><div class="project-meta"><strong>'+p.name+'</strong><span>'+p.items.length+' '+(p.name==='Seasonal Store Graphics'?'views':p.items.length===1?'design':'designs')+'</span></div><div class="project-caption">'+p.sub+'</div>';
  if(p.name==='Social Media & Posters'){
   const preview=b.querySelector('.project-image');preview.classList.add('social-cover');
-  preview.innerHTML='<span class="social-cover-tablet"><img loading="lazy" src="'+p.cover+'" alt="Aura Nail Studio landscape banner on a tablet"></span><span class="social-cover-phone"><img loading="lazy" src="assets/work-77.webp" alt="Aura Nail Studio portrait design on a phone"></span><span class="card-action" aria-hidden="true">+</span>';
+  preview.innerHTML='<span class="social-cover-tablet"><img loading="lazy" src="'+p.cover+'" alt="Aura Nail Studio landscape banner on a tablet"></span><span class="social-cover-phone"><img loading="lazy" src="./work-77.webp" alt="Aura Nail Studio portrait design on a phone"></span><span class="card-action" aria-hidden="true">+</span>';
  }
  b.addEventListener('click',()=>openProject(p,b));container.appendChild(b);
 }
@@ -264,7 +264,7 @@ const dialog=document.querySelector('#project-dialog'), media=document.querySele
 let current=null,index=0,lastFocus=null,autoPlayReels=false,socialMockupMode=true;
 const socialViewControls=document.querySelector('#social-view-controls'),socialMockupButton=document.querySelector('#social-view-mockup'),socialOriginalButton=document.querySelector('#social-view-original');
 const socialFormat={
- 'work-78.webp':{kind:'tablet',theme:'rose',label:'Aura Nail Studio landscape banner',ratio:2,companion:'assets/work-77.webp'},
+ 'work-78.webp':{kind:'tablet',theme:'rose',label:'Aura Nail Studio landscape banner',ratio:2,companion:'./work-77.webp'},
  'work-75.webp':{kind:'frame',theme:'violet',label:'Halloween poster',ratio:1750/2250},
  'work-76.webp':{kind:'frame',theme:'blue',label:'Grand opening poster',ratio:595/842},
  'work-77.webp':{kind:'phone',theme:'rose',label:'Aura Nail Studio social media design',ratio:1600/2400},
@@ -325,7 +325,7 @@ const serviceItems=[
   {label:'Web design',src:image(18)},
   {label:'Social media',src:image(78)},
   {label:'Retail design',src:image(0)},
-  {label:'AI content',src:'assets/reel-1.jpg'}
+  {label:'AI content',src:'./reel-1.jpg'}
 ];
 const servicesSection=document.querySelector('#services');
 const serviceScene=document.querySelector('#service-scene');
